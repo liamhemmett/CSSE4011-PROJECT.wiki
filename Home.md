@@ -30,3 +30,5 @@ MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication
 # DIKW Pyramid
 
 [[images/overview.png]]
+[[/images/overview.png]]
+![](../../blob/master/images/overview.png)
