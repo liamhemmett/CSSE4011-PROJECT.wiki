@@ -1,0 +1,5 @@
+# Key KPIs
+ - Image is transmitted in less than n seconds
+ - Image retains n% original pixels
+ - Less than n packets are lost per image
+ - Transmission can occur at 5m minimum
