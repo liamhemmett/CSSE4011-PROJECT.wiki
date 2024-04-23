@@ -10,6 +10,16 @@ Liam Hemmett
  - Transmission can occur at 5m minimum
  - Current image is displayed to user
 
+# System Overview
+
 # Sensors
  - Serial camera
- - IR sender/reciever
+ - IR sender/receiver
+
+# Wireless Network Communications
+MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication between the nrf52DK board and the m5Core2 will be done through one way IR communication where the nrf52DK board is the sender and the m5Core2 is the receiver.
+
+# Algorithms
+
+# DIKW Pyramid
+
