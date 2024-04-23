@@ -2,6 +2,12 @@ Transmit camera image via Infrared (IR) link.
 Marco Day
 Liam Hemmett
 
+# Team Roles
+
+## Liam Hemmett - m5Core2 & GUI
+
+## Marco Day - nrf52DK Board
+Contributions will include controlling the camera, formatting appropriate packets, and sending image over IR in predetermined communication protocol.
 
 # Key Performance Indicator
  - Image is transmitted in less than n seconds
