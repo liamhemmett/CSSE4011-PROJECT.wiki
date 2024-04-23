@@ -5,7 +5,7 @@ Liam Hemmett
 # Team Roles
 
 ## Liam Hemmett - m5Core2 & GUI
-
+Contributions with be receiving data from IR on m5 and displaying received image on GUI.
 ## Marco Day - nrf52DK Board
 Contributions will include controlling the camera, formatting appropriate packets, and sending image over IR in predetermined communication protocol.
 
