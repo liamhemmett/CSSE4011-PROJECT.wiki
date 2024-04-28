@@ -18,6 +18,7 @@ Primary responsibilities involve the nRF52840-DK board. Operating the serial cam
  - Current image is displayed to user
 
 # System Overview
+![Block Diagram of System](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/Block%20Diagram.png)
 
 # Sensors
  - Serial camera
