@@ -4,10 +4,10 @@ Liam Hemmett
 
 # Team Roles
 
-## Liam Hemmett - m5Core2 & GUI
+## Liam Hemmett (46976868) - m5Core2 & GUI
 Primary responsibilities involve handling the m5Core2 device and the GUI. m5Core2 will use an IR receiver to obtain image data to be then sent to the GUI via MQTT to be viewed by a user. Creating the protocol is a collaborative effort between partners.
 
-## Marco Day - nrf52DK Board
+## Marco Day (46406235) - nrf52DK Board
 Primary responsibilities involve the nRF52840-DK board. Operating the serial camera and parsing its data into packets conforming to the protocol to be sent via IR transmitter will be handled on the nRF52840-DK board. Creating the protocol is a collaborative effort between partners.
 
 # Key Performance Indicator
