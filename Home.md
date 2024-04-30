@@ -11,7 +11,7 @@ Primary responsibilities involve handling the m5Core2 device and the GUI. m5Core
 Primary responsibilities involve the nRF52840-DK board. Operating the serial camera and parsing its data into packets conforming to the protocol to be sent via IR transmitter will be handled on the nRF52840-DK board. Creating the protocol is a collaborative effort between partners.
 
 # Key Performance Indicator
- - Image is transmitted in less than 10 seconds
+ - **Image is transmitted in less than 10 seconds** - 
 Images should be transmitted in a reasonable amount of time to be viewed by the user.
  - Image retains 90% original pixels
 The quality of the image should not be significantly diminished as to obscure important details of the photo.
