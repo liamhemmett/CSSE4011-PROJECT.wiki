@@ -12,10 +12,15 @@ Primary responsibilities involve the nRF52840-DK board. Operating the serial cam
 
 # Key Performance Indicator
  - Image is transmitted in less than 10 seconds
+Images should be transmitted in a reasonable amount of time to be viewed by the user.
  - Image retains 90% original pixels
+The quality of the image should not be significantly diminished as to obscure important details of the photo.
  - Less than 10 packets are lost per image
+Transmission from IR devices should be consistent with minimum dropouts to ensure integrity. Lost packets could corrupt data if protocols do not have safety measures for such situations.
  - Transmission can occur at 5m minimum
+The image should be able to be transmitted over a reasonable distance to take advantage of the IR communication method.
  - Current image is displayed to user
+The user should be kept up to date with the newest image to ensure utility and responsiveness. 
 
 # System Overview
 ![Block Diagram of System](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/Block%20Diagram.png)
