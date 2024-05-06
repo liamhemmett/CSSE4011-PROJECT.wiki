@@ -48,6 +48,8 @@ For IR communications, a custom protocol will be used in place of protocols like
 MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication between the nrf52DK board and the m5Core2 will be done through one way IR communication where the nrf52DK board is the sender and the m5Core2 is the receiver.
 
 # Algorithms
+Hamming Encoding - For error checking and correction, hamming encoding will be applied
+
 
 # DIKW Pyramid
 ![image](https://github.com/liamhemmett/CSSE4011-PROJECT/assets/84697367/51f2bf9d-0262-4006-8088-e1bee667b096)
