@@ -6,7 +6,8 @@
 
 # Week 10
 - nrf4580-dk: fixed build issues and reduced proj.conf settings for faster build times
-- nrf4580-dk: device tree set up to enable GPIO pins
+- nrf4580-dk: device tree set up to enable GPIO pins but still does not work and programming LED no longer works
+- nrf4580-dk: completed IR code except for hamming encoding
 
 # Week 11
 
