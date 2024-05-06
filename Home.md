@@ -37,9 +37,10 @@ A user GUI is used to receive the image over MQTT and reconstruct the image. The
 
 ![Block Diagram of System](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/Block%20Diagram.png)
 
-For IR communications, a custom protocol will be used in place of protocols like NEC. This is due to the large data payloads required for image transmission. To ensure packets are not corrupted during transmission, parity bits will be used.
+For IR communications, a custom protocol will be used in place of protocols like NEC. This is due to the large data payloads required for image transmission. To ensure packets are not corrupted during transmission, error correction will be used through hamming encoding. The timing between pulses is the same as the NEC IR Protocol; however, the format of the packets differs.
 
 ![Communication Protocol](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/comms.png)
+![](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/IR_MSG_FRAME.jpg)
 # Sensors
  - Serial camera: Creates a 2592×1944 resolution image that can be in the formats RGB/YUV/JPEG.
  - IR sender/receiver: 38kHz and only allows for one-way communication
