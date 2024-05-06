@@ -50,6 +50,7 @@ MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication
 
 # Algorithms
 Hamming Encoding - For error checking and correction, hamming encoding will be applied
+Blockchain - After the image has been sent to the GUI, it could be saved to a database and given a blockchain token for future transactions of the image
 
 
 # DIKW Pyramid
