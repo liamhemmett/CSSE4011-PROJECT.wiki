@@ -23,11 +23,26 @@ The image should be able to be transmitted over a reasonable distance to take ad
 The user should be kept up to date with the newest image to ensure utility and responsiveness. 
 
 # System Overview
+
+Three main nodes are in use in the system; Base node (nrf4580-dk), Communications Node (m5Core2), and PC node (Computer GUI).
+
+### Base Node
+The purpose of this node is to use the camera to take images and send the data over IR.
+
+### Communications Node
+This node's only purpose is to receive IR signals, and reformat the data to be sent over MQTT to the GUI.
+
+### PC Node
+A user GUI is used to receive the image over MQTT and reconstruct the image. The GUI will not be able to control the camera due to the unidirectional IR transmission.
+
 ![Block Diagram of System](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/Block%20Diagram.png)
+
+For IR communications, a custom protocol will be used in place of protocols like NEC. This is due to the large data payloads required for image transmission. To ensure packets are not corrupted during transmission, parity bits will be used.
+
 ![Communication Protocol](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/comms.png)
 # Sensors
- - Serial camera
- - IR sender/receiver
+ - Serial camera: Creates a 2592×1944 resolution image that can be in the formats RGB/YUV/JPEG.
+ - IR sender/receiver: 38kHz and only allows for one-way communication
 
 # Wireless Network Communications
 MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication between the nrf52DK board and the m5Core2 will be done through one way IR communication where the nrf52DK board is the sender and the m5Core2 is the receiver.
