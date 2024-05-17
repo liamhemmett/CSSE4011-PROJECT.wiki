@@ -42,7 +42,7 @@ For IR communications, a custom protocol will be used in place of protocols like
 ![Communication Protocol](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/comms.png)
 ![](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/IR_MSG_FRAME.jpg)
 # Sensors
- - Serial camera: Creates a 2592×1944 resolution image that can be in the formats RGB/YUV/JPEG.
+ - Serial camera: Creates up to a 2592×1944 resolution image that can be in the formats RGB/YUV/JPEG.
  - IR sender/receiver: 38kHz and only allows for one-way communication
 
 # Wireless Network Communications
