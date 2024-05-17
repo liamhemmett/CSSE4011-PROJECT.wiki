@@ -10,6 +10,9 @@
 - nrf4580-dk: completed IR code except for hamming encoding
 
 # Week 11
+- nrf4580-dk: fixed GPIO code issue so IR sensor now works
+- nrf4580-dk: wrote code for SPI but have not been able to get right outputs on console
 
 # Week 12
+- nrf4580-dk: attempting to change from GPIO to PWM for testing to see if PWM is needed
 
