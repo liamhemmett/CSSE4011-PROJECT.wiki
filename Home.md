@@ -50,7 +50,7 @@ MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication
 
 # Algorithms
 Hamming Encoding - For error checking and correction, hamming encoding will be applied
-Deep Learning - Image recognition used such that if a person is in frame, the GUI alerts. Perhaps using YOLO
+Time Synchronisation - Using linear regression, the timing will be synchronised to ensure timestamps are accurate
 
 
 # DIKW Pyramid
