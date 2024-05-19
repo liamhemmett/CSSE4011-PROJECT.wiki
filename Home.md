@@ -52,6 +52,32 @@ MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication
 Hamming Encoding - For error checking and correction, hamming encoding will be applied
 Time Synchronisation - Using linear regression, the timing will be synchronised to ensure timestamps are accurate
 
+# Equipment
+ list of equipment used.
+ - nrf4580-dk
+ - m5core2
+ - IR Transmitter
+ - IR Receiver
+ - Breadboard
+ - Serial Camera
+
+Progression:
+Week 1:
+Initial Setup:
+Hardware Acquisition: All required hardware components (nRF52840-DK, m5Core2, IR transmitter and receiver, serial camera) were received.
+Basic Configuration: Initial configuration and setup of the nRF52840-DK and m5Core2 devices were completed, including basic tests.
+
+Week 2:
+Protocol Development:
+Custom Protocol Design: Designed a protocol for IR communication, focusing on packet structure and timing synchronization.
+Implementation: Developed communication protocol on both the nRF52840-DK and m5Core2 devices.
+
+Week 3:
+Testing:
+IR transmission: Tested and found inconsistent. Improvements made, However, remains vulnerable to inaccuracies. 
+GUI Development:
+Design: Designed the user interface for the PC node, focusing on user experience and ease of use.
+Implementation: Developed the GUI to receive image data via MQTT, reconstruct the images, and display them in real-time.
 
 # DIKW Pyramid
 ![image](https://github.com/liamhemmett/CSSE4011-PROJECT/assets/84697367/51f2bf9d-0262-4006-8088-e1bee667b096)
