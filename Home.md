@@ -27,6 +27,7 @@ The user should be kept up to date with the newest image to ensure utility and r
 Three main nodes are in use in the system; Base node (nrf4580-dk), Communications Node (m5Core2), and PC node (Computer GUI).
 
 ### Base Node
+![Flowchart of base node](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/nrf_flow.png)
 The purpose of this node is to use the camera to take images and send the data over IR.
 
 ### Communications Node
