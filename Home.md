@@ -49,7 +49,7 @@ For IR communications, a custom protocol will be used in place of protocols like
 MQTT will be utilised to send data from the m5Core2 to the PC GUI. Communication between the nrf52DK board and the m5Core2 will be done through one way IR communication where the nrf52DK board is the sender and the m5Core2 is the receiver.
 
 # Algorithms
-Hamming Encoding - For error checking and correction, hamming encoding will be applied
+Hamming Encoding - For error checking and correction, hamming encoding will be applied\n
 Time Synchronisation - Using linear regression, the timing will be synchronised to ensure timestamps are accurate
 
 # Equipment
