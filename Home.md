@@ -28,7 +28,8 @@ Three main nodes are in use in the system; Base node (nrf4580-dk), Communication
 
 ### Base Node
 ![Flowchart of base node](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/nrf_flow.png)
-The purpose of this node is to use the camera to take images and send the data over IR.
+
+The purpose of this node is to use the camera to take images and send the data over IR. To take an image, a user push button is pressed.
 
 ### Communications Node
 This node's only purpose is to receive IR signals, and reformat the data to be sent over MQTT to the GUI.
@@ -88,4 +89,8 @@ Implementation: Developed the GUI to receive image data via MQTT, reconstruct th
 
 # Results
 
-The KPIs were unfortunately not met for this project.
+The KPIs were unfortunately not met for this project. Difficulties were found during testing of IR communication such as faulty sensors and data unintentionally being bit shifted. It was found that packets were often corrupted during transmission possibly due to obstructions, distance, consistent line of sight, and timing issues. A rate of 800 Bytes per second was achieved which potentially allowed a JPG image of 320x240 pixels to be transferred over 12 seconds. This does not account for lost packets.
+
+The camera was also not able to function possibly due to incorrect SPI configuration on the base node. A logic analyzer could be used to further debug this issue; however, it should be noted that when powered on the camera's CLK and MISO pins were consistently high when measured with a multimeter.
+
+Hamming encoding and time synchronization were not able to be implemented due to the aforementioned issues not being resolved.
