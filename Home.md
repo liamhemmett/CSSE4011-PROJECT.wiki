@@ -85,8 +85,6 @@ Implementation: Developed the GUI to receive image data via MQTT, reconstruct th
 # DIKW Pyramid
 ![image](https://github.com/liamhemmett/CSSE4011-PROJECT/assets/84697367/51f2bf9d-0262-4006-8088-e1bee667b096)
 
-![image](https://github.com/liamhemmett/CSSE4011-PROJECT/assets/84697367/e195f4ac-dcc2-457b-a21d-526d624412b3)
-
 # Results
 
 The KPIs were unfortunately not met for this project. Difficulties were found during testing of IR communication such as faulty sensors and data unintentionally being bit shifted. It was found that packets were often corrupted during transmission possibly due to obstructions, distance, consistent line of sight, and timing issues. A rate of 800 Bytes per second was achieved which potentially allowed a JPG image of 320x240 pixels to be transferred over 12 seconds. This does not account for lost packets.
