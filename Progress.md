@@ -14,5 +14,5 @@
 - nrf4580-dk: wrote code for SPI but have not been able to get right outputs on console
 
 # Week 12
-- nrf4580-dk: attempting to change from GPIO to PWM for testing to see if PWM is needed
+- nrf4580-dk: Set up PWM and achieved IR communication
 
