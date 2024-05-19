@@ -37,7 +37,7 @@ A user GUI is used to receive the image over MQTT and reconstruct the image. The
 
 ![Block Diagram of System](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/Block%20Diagram.png)
 
-For IR communications, a custom protocol will be used in place of protocols like NEC. This is due to the large data payloads required for image transmission. To ensure packets are not corrupted during transmission, error correction will be used through hamming encoding. The timing between pulses is the same as the NEC IR Protocol; however, the format of the packets differs.
+For IR communications, a custom protocol will be used in place of protocols like NEC. This is due to the large data payloads required for image transmission. To ensure packets are not corrupted during transmission, error correction will be used through hamming encoding. The timing between pulses is the same as the NEC IR Protocol; however, the format of the packets differs. A logical 1 is denoted by a 562.2us burst at 38kHz followed by a 1687us period of no signal. A logical 0 is denoted by a 562.2us burst at 38kHz followed by a 562.2us period of no signal. 
 
 ![Communication Protocol](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/comms_new.png)
 ![](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/IR_MSG_FRAME.jpg)
