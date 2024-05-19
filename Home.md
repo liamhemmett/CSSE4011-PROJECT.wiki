@@ -3,7 +3,7 @@ Marco Day
 Liam Hemmett
 
 # Team Roles
-
+![Team Photo](https://github.com/liamhemmett/CSSE4011-PROJECT/blob/main/images/WIN_20240518_17_15_16_Pro.jpg)
 ## Liam Hemmett (46976868) - m5Core2 & GUI
 Primary responsibilities involve handling the m5Core2 device and the GUI. m5Core2 will use an IR receiver to obtain image data to be then sent to the GUI via MQTT to be viewed by a user. Creating the protocol is a collaborative effort between partners.
 
