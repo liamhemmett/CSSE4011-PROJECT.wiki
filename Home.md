@@ -11,7 +11,7 @@ Primary responsibilities involve handling the m5Core2 device and the GUI. m5Core
 Primary responsibilities involve the nRF52840-DK board. Operating the serial camera and parsing its data into packets conforming to the protocol to be sent via IR transmitter will be handled on the nRF52840-DK board. Creating the protocol is a collaborative effort between partners.
 
 # Key Performance Indicator
- - **Image is transmitted in less than 10 seconds** - 
+ - **Image is transmitted in less than 1 minute** - 
 Images should be transmitted in a reasonable amount of time to be viewed by the user.
  - **Image retains 90% original pixels** - 
 The quality of the image should not be significantly diminished as to obscure important details of the photo.
@@ -57,3 +57,7 @@ Time Synchronisation - Using linear regression, the timing will be synchronised 
 ![image](https://github.com/liamhemmett/CSSE4011-PROJECT/assets/84697367/51f2bf9d-0262-4006-8088-e1bee667b096)
 
 ![image](https://github.com/liamhemmett/CSSE4011-PROJECT/assets/84697367/e195f4ac-dcc2-457b-a21d-526d624412b3)
+
+# Results
+
+The KPIs were unfortunately not met for this project.
