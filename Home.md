@@ -61,7 +61,7 @@ Time Synchronisation - Using linear regression, the timing will be synchronised 
  - Breadboard
  - Serial Camera
 
-Progression:
+# Progression:
 Week 1:
 Initial Setup:
 Hardware Acquisition: All required hardware components (nRF52840-DK, m5Core2, IR transmitter and receiver, serial camera) were received.
